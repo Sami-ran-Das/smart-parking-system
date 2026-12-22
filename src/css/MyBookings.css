@@ -1,0 +1,256 @@
+/* My Bookings Page */
+.my-bookings-page {
+    min-height: 100vh;
+    padding: 100px 7%;
+    background: #f8fafc;
+}
+
+/* Header */
+.my-bookings-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.my-bookings-header h1 {
+    font-size: 43px;
+    color: #172033;
+    margin: 10px 0;
+}
+
+.my-bookings-header h1 strong {
+    color: #16a34a;
+}
+
+.my-bookings-header p {
+    color: #222324;
+    font-size: 17px;
+    margin: 0;
+}
+
+/* Booking Container */
+.bookings-container {
+    width: 100%;
+}
+
+/* Booking Card */
+.booking-card {
+    max-width: 1000px;
+    margin: 0 auto 25px;
+    padding: 31px;
+    background: #cbe9e5;
+    border: 1px solid #b8ddd8;
+    border-radius: 21px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    transition: 0.3s ease;
+}
+
+.booking-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+/* Booking Card Header */
+.booking-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 21px;
+    margin-bottom: 25px;
+}
+
+.booking-card-header h2 {
+    color: #172033;
+    font-size: 26px;
+    margin: 0 0 8px;
+}
+
+.booking-card-header p {
+    color: #f35889;
+    margin: 0;
+}
+
+/* Booking Status */
+.booking-status {
+    padding: 8px 15px;
+    background: #18e9c994;
+    border-radius: 21px;
+    color: #16a34a;
+    font-size: 17px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Booking Information */
+.booking-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 20px 0;
+    border-top: 1px solid #b8ddd8;
+    border-bottom: 1px solid #b8ddd8;
+}
+
+.booking-info div {
+    padding: 15px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.booking-info div:hover {
+    transform: translateY(-2px);
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+}
+
+.booking-info small {
+    display: block;
+    margin-bottom: 6px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.booking-info strong {
+    color: #172033;
+    font-size: 15px;
+}
+
+/* New Booking Button */
+.new-booking-btn {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 12px 20px;
+    background: #16a34a;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.new-booking-btn:hover {
+    background: #15803d;
+    transform: translateY(-2px);
+}
+
+.new-booking-btn:active {
+    transform: translateY(0);
+}
+
+/* No Booking */
+.no-booking {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 50px 30px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+.no-booking h2 {
+    margin: 0 0 10px;
+    color: #172033;
+    font-size: 25px;
+}
+
+.no-booking p {
+    margin: 0 0 25px;
+    color: #64748b;
+    font-size: 15px;
+}
+
+.no-booking a {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #16a34a;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.no-booking a:hover {
+    background: #15803d;
+    transform: translateY(-2px);
+}
+
+.no-booking a:active {
+    transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .my-bookings-page {
+        padding: 80px 5%;
+    }
+
+    .my-bookings-header h1 {
+        font-size: 34px;
+    }
+
+    .booking-card {
+        padding: 22px;
+    }
+
+    .booking-card-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .booking-info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .my-bookings-page {
+        padding: 70px 4%;
+    }
+
+    .my-bookings-header h1 {
+        font-size: 28px;
+    }
+
+    .my-bookings-header p {
+        font-size: 14px;
+    }
+
+    .booking-card {
+        padding: 18px;
+        border-radius: 15px;
+    }
+
+    .booking-card-header h2 {
+        font-size: 21px;
+    }
+
+    .booking-status {
+        font-size: 14px;
+    }
+
+    .booking-info {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .booking-info div {
+        padding: 12px;
+    }
+
+    .new-booking-btn,
+    .no-booking a {
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+    .no-booking {
+        padding: 40px 20px;
+    }
+}

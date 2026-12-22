@@ -1,0 +1,225 @@
+/* Favorites Page */
+.favorites-page {
+    min-height: 100vh;
+    padding: 100px 7%;
+    background: #f8fafc;
+}
+/* Favorites Header */
+.favorites-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.favorites-header h1 {
+    font-size: 43px;
+    color: #172033;
+    margin: 10px 0;
+}
+.favorites-header h1 strong {
+    color: #16a34a;
+}
+
+.favorites-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 16px;
+}
+/* Section Badge */
+.favorites-header .section-badge {
+    display: inline-block;
+    padding: 9px 17px;
+    background: #e8f8ef;
+    border: 1px solid #bbf7d0;
+    border-radius: 21px;
+    color: #16a34a;
+    font-size: 14px;
+    font-weight: 600;
+}
+/* Favorites Container */
+.favorites-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+/* Favorite Card */
+.favorite-card {
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+/* Favorite Card Top */
+.favorite-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.favorite-icon {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e8f8ef;
+    border-radius: 14px;
+    color: #16a34a;
+}
+/* Remove Favorite Button */
+.remove-favorite-btn {
+    padding: 9px 15px;
+    border: 1px solid #fecdd3;
+    border-radius: 9px;
+    background: #fff1f2;
+    color: #e11d48;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.remove-favorite-btn:hover {
+    background: #ffe4e6;
+    border-color: #fda4af;
+}
+/* Favorite Title */
+.favorite-card h2 {
+    margin: 0 0 10px;
+    color: #172033;
+    font-size: 25px;
+}
+
+/* Favorite Location */
+.favorite-location {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.favorite-location svg {
+    color: #16a34a;
+}
+/* Favorite Details */
+.favorite-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 25px;
+}
+.favorite-details div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 13px 10px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    color: #172033;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+.favorite-details div:hover {
+    background: #e8f8ef;
+    border-color: #bbf7d0;
+    transform: translateY(-2px);
+}
+.favorite-details svg {
+    color: #16a34a;
+}
+.favorite-book-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 21px;
+    background: #16a34a;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+.favorite-book-btn:hover {
+    background: #15803d;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(22, 163, 74, 0.2);
+}
+.favorite-book-btn:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+.favorite-card {
+    transition: 0.3s ease;
+}
+
+.favorite-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.09);
+}
+@media (max-width: 768px) {
+    .favorites-page {
+        padding: 80px 5%;
+    }
+
+    .favorites-header h1 {
+        font-size: 36px;
+    }
+
+    .favorite-card {
+        padding: 25px;
+    }
+
+    .favorite-details {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 480px) {
+    .favorites-page {
+        padding: 70px 4%;
+    }
+
+    .favorites-header {
+        margin-bottom: 35px;
+    }
+
+    .favorites-header h1 {
+        font-size: 30px;
+    }
+
+    .favorites-header p {
+        font-size: 14px;
+    }
+
+    .favorite-card {
+        padding: 20px;
+        border-radius: 16px;
+    }
+
+    .favorite-card h2 {
+        font-size: 22px;
+    }
+
+    .favorite-card-top {
+        margin-bottom: 18px;
+    }
+
+    .favorite-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .favorite-book-btn {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+    }
+
+    .remove-favorite-btn {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+}

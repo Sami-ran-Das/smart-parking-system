@@ -1,0 +1,121 @@
+/* Not Found Page */
+.not-found-page {
+    min-height: 100vh;
+    padding: 100px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    background: #f8fafc;
+}
+/* Not Found Container */
+.not-found-container {
+    max-width: 600px;
+    width: 100%;
+    padding: 55px 35px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 21px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+/* 404 Number */
+.not-found-number {
+    display: block;
+    margin-bottom: 10px;
+    color: #f02929;
+    font-size: 80px;
+    font-weight: 800;
+    line-height: 1;
+}
+.not-found-container h1 {
+    margin: 0 0 12px;
+    color: #eb4848;
+    font-size: 30px;
+}
+/* Description */
+.not-found-container p {
+    margin: 0;
+    color: #161618;
+    font-size: 18px;
+}
+/* Back To Home Button */
+.not-found-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 22px;
+    background: #16a34a;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+.not-found-btn:hover {
+    background: #15803d;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(22, 163, 74, 0.2);
+}
+.not-found-btn:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+/* Final Polish */
+.not-found-container {
+    transition: 0.3s ease;
+}
+
+.not-found-container:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .not-found-page {
+        padding: 80px 5%;
+    }
+
+    .not-found-container {
+        padding: 45px 30px;
+    }
+
+    .not-found-number {
+        font-size: 70px;
+    }
+
+    .not-found-container h1 {
+        font-size: 27px;
+    }
+}
+
+@media (max-width: 480px) {
+    .not-found-page {
+        padding: 70px 4%;
+    }
+
+    .not-found-container {
+        padding: 40px 20px;
+        border-radius: 16px;
+    }
+
+    .not-found-number {
+        font-size: 60px;
+    }
+
+    .not-found-container h1 {
+        font-size: 24px;
+    }
+
+    .not-found-container p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .not-found-btn {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+    }
+}

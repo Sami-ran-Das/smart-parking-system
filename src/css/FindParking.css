@@ -1,0 +1,793 @@
+/* Main Page */
+.find-parking-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 60px 7%;
+    background: #f8fafc;
+    box-sizing: border-box;
+}
+
+/* Header */
+.find-parking-header {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+/* Section Badge */
+.find-parking-header .section-badge {
+    display: inline-block;
+    padding: 8px 18px;
+    margin-bottom: 18px;
+
+    background: #e8f7ef;
+    color: #16a34a;
+
+    border-radius: 30px;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Main Heading */
+.find-parking-header h1 {
+    margin: 0;
+
+    font-size: 44px;
+    line-height: 1.2;
+
+    color: #111827;
+    font-weight: 700;
+}
+
+/* Heading Highlight */
+.find-parking-header h1 strong {
+    color: #16a34a;
+}
+
+/* Header Paragraph */
+.find-parking-header p {
+    margin-top: 15px;
+
+    font-size: 18px;
+    line-height: 1.5;
+
+    color: #343539;
+}
+
+/* ======================================== SEARCH SECTION ======================================== */
+
+.find-parking-search {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto 45px;
+
+    padding: 25px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+
+    box-sizing: border-box;
+}
+
+/* Search Field */
+.search-field {
+    width: 100%;
+}
+
+
+/* Label */
+.search-field label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    color: #374151;
+}
+
+/* Search Input Box */
+.search-input {
+    width: 100%;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 14px;
+
+    background: #f9fafb;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+
+    box-sizing: border-box;
+
+    transition: 0.3s ease;
+}
+
+/* Input Icon */
+.search-input>span {
+    margin-right: 10px;
+
+    font-size: 18px;
+}
+
+
+/* Input */
+.search-input input,
+.search-input select {
+    width: 100%;
+    height: 100%;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: #374151;
+
+    font-size: 14px;
+
+    font-family: inherit;
+}
+
+
+/* Input Focus */
+.search-input:focus-within {
+    border-color: #16a34a;
+
+    box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.1);
+}
+
+
+/* Select */
+.search-input select {
+    cursor: pointer;
+}
+
+
+/* Readonly Location */
+.search-input input[readonly] {
+    cursor: default;
+}
+
+/* ======================================= FIND PARKING - PART 2 Parking Price Section ======================================== */
+/* Price Section */
+.vehicle-price-info {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto 50px;
+    padding: 25px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+
+    box-sizing: border-box;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+}
+
+/* Price Heading */
+.vehicle-price-info h2 {
+    margin: 0 0 20px;
+    font-size: 25px;
+    font-weight: 700;
+    color: #111827;
+}
+
+/* Price Option */
+.price-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Individual Price */
+.price-options>div {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 16px 18px;
+    background: #f2f3f4;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    transition: 03s ease;
+}
+
+/* Vehicle Icon */
+.price-options>div>span:first-child {
+    font-size: 25px;
+    margin-top: -10px;
+}
+
+/* Vehicle Name */
+.price-options>div strong {
+    flex: 1;
+    font-size: 18px;
+    color: #374151;
+}
+
+/* Price */
+.price-options>div>span:last-child {
+    font-size: 14px;
+    font-weight: 700;
+    color: #16a34a;
+}
+
+/* Hover Effect */
+.price-options>div:hover {
+    border-color: #16a34a;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(22, 163, 74, 0.08);
+}
+
+/* ======================================== FIND PARKING - PART 3  Parking Results + Parking Card ======================================= */
+
+/* Parking Results Section */
+.parking-results {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 50px;
+}
+
+/* Section Heading */
+.section-heading {
+    margin-bottom: 25px;
+}
+
+/* Small Heading */
+.section-heading>span {
+    display: inline-block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #16a34a;
+}
+
+/* Section Title */
+.section-heading h2 {
+    margin: 0;
+    font-size: 30px;
+    color: #111827;
+}
+
+/* Title Highlight */
+.section-heading h2 strong {
+    color: #16a34a;
+}
+
+/* Section Paragraph */
+.section-heading p {
+    margin: 10px 0 0;
+    color: #131515;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Parking Grid */
+.parking-results-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+
+/* Parking Card */
+.parking-result-card {
+    width: 100%;
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    box-sizing: border-box;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+/* Card Hover */
+.parking-result-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Parking Header */
+.parking-result-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+/* Parking Name */
+.parking-result-header h3 {
+    margin: 0 0 8px;
+    font-size: 21px;
+    color: #111827;
+}
+
+/* Parking Location */
+.parking-result-header p {
+    margin: 0;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+/* Rating */
+.parking-rating {
+    padding: 7px 12px;
+    background: #fff7ed;
+    color: #ea580c;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Availability Row */
+.parking-availability {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 13px;
+}
+
+/* Available Text */
+.parking-availability span:first-child {
+    color: #16a34a;
+    font-weight: 600;
+}
+
+/* Total Slots */
+.parking-availability span:last-child {
+    color: #6b7280;
+}
+
+/* Parking Slots Container */
+.parking-slots {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+/* Common Slot */
+.parking-slot {
+    min-height: 75px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 10px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #ffffff;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.25s ease;
+}
+
+/* Slot Number */
+.parking-slot strong {
+    font-size: 17px;
+}
+
+/* Slot Status Text */
+.parking-slot span {
+    font-size: 11px;
+}
+
+/* Available Slot */
+.parking-slot.available {
+    border-color: #86efac;
+    background: #f0fdf4;
+    color: #15803d;
+}
+
+/* Available Hover */
+.parking-slot.available:hover {
+    border-color: #16a34a;
+    background: #dcfce7;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(22, 163, 74, 0.12);
+}
+
+/* Occupied Slot */
+.parking-slot.occupied {
+    border-color: #fecaca;
+    background: #fef2f2;
+    color: #dc2626;
+    cursor: not-allowed;
+    opacity: 0.75;
+}
+
+/* Selected Slot */
+.parking-slot.selected {
+    border-color: #16a34a;
+    background: #16a34a;
+    color: #ffffff;
+    box-shadow: 0 6px 18px rgba(22, 163, 74, 0.25);
+    transform: translateY(-2px);
+}
+
+/* Parking Price */
+.parking-result-price {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 18px;
+    border-top: 1px solid #e5e7eb;
+}
+
+/* Price Label */
+.parking-result-price small {
+    font-size: 17px;
+
+    color: #e10f0f;
+}
+
+/* Price Amount */
+.parking-result-price strong {
+    font-size: 22px;
+    color: #16a34a;
+}
+
+/* Price Per Hour */
+.parking-result-price strong span {
+    margin-left: 3px;
+    font-size: 18px;
+    font-weight: 500;
+    color: #0f0f10;
+}
+
+/* Selected Parking Section */
+.selected-parking-section {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 50px;
+}
+
+/* Selected Parking Card */
+.selected-parking-card {
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #bbf7d0;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(22, 163, 74, 0.08);
+    box-sizing: border-box;
+}
+
+/* Selected Badge */
+.selected-badge {
+    display: inline-block;
+    padding: 7px 14px;
+    background: #dcfce7;
+    color: #15803d;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Selected Parking Name */
+.selected-parking-card h2 {
+    margin: 15px 0 8px;
+    font-size: 25px;
+    color: #111827;
+}
+
+/* Selected Location */
+.selected-parking-card>p {
+    margin: 0 0 25px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* Selected Details */
+.selected-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+/* Individual Detail */
+.selected-details>div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 15px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+}
+
+/* Detail Label */
+.selected-details small {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+/* Detail Value */
+.selected-details strong {
+    font-size: 16px;
+    color: #111827;
+}
+
+/* Booking Button */
+.book-slot-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50px;
+    padding: 0 25px;
+    background: #16a34a;
+    color: #ffffff;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+/* Booking Button Hover */
+.book-slot-btn:hover {
+    background: #15803d;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(22, 163, 74, 0.2);
+}
+
+/* ======================================== RESPONSIVE DESIGN ======================================== */
+/* Tablet */
+@media (max-width: 900px) {
+    .find-parking-page {
+        padding: 50px 5%;
+    }
+
+    .find-parking-search {
+        grid-template-columns: 1fr;
+    }
+
+    .price-options {
+        grid-template-columns: 1fr;
+    }
+
+    .parking-slots {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .selected-details {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .find-parking-page {
+        padding: 35px 20px;
+    }
+
+    .find-parking-header h1 {
+        font-size: 32px;
+    }
+
+    .find-parking-header p {
+        font-size: 14px;
+    }
+
+    .find-parking-search {
+        padding: 18px;
+    }
+
+    .vehicle-price-info {
+        padding: 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .parking-result-card {
+        padding: 18px;
+    }
+
+    .parking-result-header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .parking-rating {
+        align-self: flex-start;
+    }
+
+    .parking-slots {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .selected-parking-card {
+        padding: 20px;
+    }
+
+    .book-slot-btn {
+        width: 100%;
+    }
+}
+
+/* Page Smooth Animation */
+.find-parking-page {
+    animation: pageFadeIn 0.6s ease;
+}
+
+/* Header Animation */
+.find-parking-header {
+    animation: slideDown 0.6s ease;
+}
+
+/* Search Box Hover */
+.find-parking-search {
+    transition: 0.3s ease;
+}
+.find-parking-search:hover {
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+}
+
+/* Search Input Focus */
+.search-input {
+    transition: 0.3s ease;
+}
+.search-input:focus-within {
+    border-color: #16a34a;
+    box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.08);
+}
+
+/* Parking Card Animation */
+.parking-result-card {
+    animation: cardFadeIn 0.6s ease;
+    transition: 0.3s ease;
+}
+.parking-result-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+/* Parking Slot Hover */
+.parking-slot.available {
+    transition: 0.25s ease;
+}
+.parking-slot.available:hover {
+    transform: translateY(-3px);
+    border-color: #16a34a;
+    background: #f0fdf4;
+    box-shadow: 0 6px 15px rgba(22, 163, 74, 0.12);
+}
+
+/* Selected Slot */
+.parking-slot.selected {
+    background: #16a34a;
+    color: #ffffff;
+    border-color: #16a34a;
+    transform: scale(1.03);
+    box-shadow: 0 6px 18px rgba(22, 163, 74, 0.2);
+}
+
+/* Occupied Slot */
+.parking-slot.occupied {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+/* Price Option Hover */
+.price-options > div {
+    transition: 0.3s ease;
+}
+.price-options > div:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* Rating */
+.parking-rating {
+    transition: 0.3s ease;
+}
+.parking-rating:hover {
+    transform: scale(1.05);
+}
+
+/* Selected Card Animation */
+.selected-parking-section {
+    animation: selectedSlideUp 0.5s ease;
+}
+
+/* Booking Button */
+.book-slot-btn {
+    transition: 0.3s ease;
+}
+.book-slot-btn:hover {
+    transform: translateY(-2px);
+}
+.book-slot-btn:active {
+    transform: translateY(0);
+}
+
+/* Animations */
+@keyframes pageFadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes cardFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes selectedSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Prevent Horizontal Overflow */
+.find-parking-page {
+    overflow-x: hidden;
+}
+
+/* Small Mobile Fix */
+@media (max-width: 400px) {
+    .parking-slots {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+    .parking-slot {
+        min-height: 60px;
+        padding: 8px;
+    }
+    .parking-slot strong {
+        font-size: 14px;
+    }
+    .parking-slot span {
+        font-size: 11px;
+    }
+    .find-parking-header h1 {
+        font-size: 28px;
+    }
+}

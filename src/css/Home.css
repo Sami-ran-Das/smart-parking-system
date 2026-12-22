@@ -1,0 +1,2706 @@
+/* ======================================== HOME PAGE ======================================== */
+
+.home-page {
+  overflow: hidden;
+}
+
+
+/* ======================================== HERO SECTION ======================================== */
+
+.hero-section {
+  position: relative;
+  min-height: 680px;
+  padding: 90px 7%;
+
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 60px;
+
+  background:
+    radial-gradient(circle at 15% 20%,
+      rgba(34, 211, 238, 0.18),
+      transparent 35%),
+    radial-gradient(circle at 85% 70%,
+      rgba(139, 92, 246, 0.18),
+      transparent 35%),
+    linear-gradient(135deg,
+      #f8feff,
+      #f5f3ff,
+      #ffffff);
+}
+
+
+/* ======================================== HERO CONTENT ======================================== */
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+}
+
+
+/* Badge */
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 8px 14px;
+
+  color: #6d28d9;
+
+  background: rgba(255, 255, 255, 0.65);
+
+  border: 1px solid rgba(124, 58, 237, 0.15);
+  border-radius: 50px;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  box-shadow:
+    0 8px 25px rgba(124, 58, 237, 0.08);
+
+  backdrop-filter: blur(12px);
+
+  animation: badgeFloat 3s ease-in-out infinite;
+}
+
+@keyframes badgeFloat {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+
+/* Heading */
+
+.hero-content h1 {
+  margin-top: 22px;
+
+  font-size: clamp(48px, 5.5vw, 76px);
+  line-height: 1.05;
+
+  letter-spacing: -3px;
+
+  color: #111827;
+}
+
+.hero-content h1 span {
+  background:
+    linear-gradient(90deg,
+      #0891b2,
+      #6366f1,
+      #8b5cf6);
+
+  background-size: 200% auto;
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  animation: textGradient 5s ease infinite;
+}
+
+@keyframes textGradient {
+  0% {
+    background-position: 0% center;
+  }
+
+  50% {
+    background-position: 100% center;
+  }
+
+  100% {
+    background-position: 0% center;
+  }
+}
+
+
+/* Description */
+
+.hero-content p {
+  max-width: 560px;
+
+  margin-top: 24px;
+
+  color: #64748b;
+
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+
+/* ======================================== HERO BUTTONS ======================================== */
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  margin-top: 32px;
+}
+
+.hero-primary-btn,
+.hero-secondary-btn {
+  padding: 14px 22px;
+
+  border-radius: 12px;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  transition: all 0.3s ease;
+}
+
+
+/* Primary Button */
+
+.hero-primary-btn {
+  color: #ffffff;
+
+  background:
+    linear-gradient(135deg,
+      #0891b2,
+      #6366f1,
+      #7c3aed);
+
+  background-size: 200% 200%;
+
+  box-shadow:
+    0 12px 25px rgba(99, 102, 241, 0.25);
+}
+
+.hero-primary-btn:hover {
+  transform: translateY(-4px);
+
+  background-position: 100% 50%;
+
+  box-shadow:
+    0 16px 32px rgba(124, 58, 237, 0.3);
+}
+
+
+/* Secondary Button */
+
+.hero-secondary-btn {
+  color: #475569;
+
+  background: rgba(255, 255, 255, 0.65);
+
+  border: 1px solid rgba(148, 163, 184, 0.25);
+
+  backdrop-filter: blur(10px);
+}
+
+.hero-secondary-btn:hover {
+  color: #7c3aed;
+
+  border-color: rgba(124, 58, 237, 0.25);
+
+  transform: translateY(-4px);
+
+  background: rgba(255, 255, 255, 0.9);
+}
+
+
+/* ======================================== HERO STATS ======================================== */
+
+.hero-stats {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+
+  margin-top: 48px;
+}
+
+.hero-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hero-stat strong {
+  font-size: 24px;
+  color: #111827;
+}
+
+.hero-stat span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+
+/* ======================================== HERO VISUAL ======================================== */
+
+.hero-visual {
+  position: relative;
+
+  min-height: 480px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* ======================================== PARKING CARD ======================================== */
+
+.parking-card {
+  position: relative;
+  z-index: 2;
+
+  width: min(440px, 90%);
+
+  padding: 26px;
+
+  background: rgba(255, 255, 255, 0.65);
+
+  border: 1px solid rgba(255, 255, 255, 0.75);
+
+  border-radius: 28px;
+
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+
+  box-shadow:
+    0 30px 70px rgba(79, 70, 229, 0.15);
+
+  animation: cardFloat 5s ease-in-out infinite;
+}
+
+@keyframes cardFloat {
+
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-12px) rotate(0.5deg);
+  }
+}
+
+
+/* Parking Card Header */
+
+.parking-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 25px;
+
+  color: #334155;
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.live-status {
+  color: #059669;
+  font-size: 12px;
+}
+
+
+/* ======================================== PARKING SLOTS ======================================== */
+
+.parking-visual {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 12px;
+
+  padding: 15px;
+
+  background: rgba(241, 245, 249, 0.65);
+
+  border-radius: 18px;
+}
+
+.parking-slot {
+  height: 85px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  font-size: 14px;
+  font-weight: 800;
+
+  transition: all 0.3s ease;
+}
+
+.parking-slot:hover {
+  transform: scale(1.05);
+}
+
+.parking-slot.available {
+  color: #047857;
+
+  background: rgba(167, 243, 208, 0.55);
+
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.parking-slot.occupied {
+  color: #b91c1c;
+
+  background: rgba(254, 202, 202, 0.55);
+
+  border: 1px solid rgba(239, 68, 68, 0.15);
+}
+
+
+/* ======================================== PARKING CARD FOOTER ======================================== */
+
+.parking-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-top: 22px;
+
+  color: #64748b;
+
+  font-size: 13px;
+}
+
+.parking-card-footer strong {
+  color: #7c3aed;
+  font-size: 18px;
+}
+
+
+/* ======================================== FLOATING CARDS ======================================== */
+
+.floating-card {
+  position: absolute;
+  z-index: 3;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 14px 17px;
+
+  background: rgba(255, 255, 255, 0.72);
+
+  border: 1px solid rgba(255, 255, 255, 0.8);
+
+  border-radius: 16px;
+
+  backdrop-filter: blur(18px);
+
+  box-shadow:
+    0 15px 35px rgba(79, 70, 229, 0.12);
+}
+
+.floating-card span {
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #7c3aed;
+
+  background: rgba(139, 92, 246, 0.1);
+
+  border-radius: 10px;
+}
+
+.floating-card div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.floating-card strong {
+  color: #1e293b;
+  font-size: 12px;
+}
+
+.floating-card small {
+  color: #94a3b8;
+  font-size: 10px;
+}
+
+
+/* Floating Positions */
+
+.floating-card-one {
+  top: 70px;
+  right: 5%;
+
+  animation: floatingOne 4s ease-in-out infinite;
+}
+
+.floating-card-two {
+  bottom: 70px;
+  left: 2%;
+
+  animation: floatingTwo 4.5s ease-in-out infinite;
+}
+
+@keyframes floatingOne {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes floatingTwo {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(10px);
+  }
+}
+
+
+/* ======================================== PARKING SEARCH SECTION ======================================== */
+
+.parking-search-section {
+  position: relative;
+
+  padding: 90px 7%;
+
+  background: #ffffff;
+}
+
+
+/* ======================================== SECTION HEADING ======================================== */
+
+.section-heading {
+  max-width: 700px;
+
+  margin: 0 auto 40px;
+
+  text-align: center;
+}
+
+.section-heading>span {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 8px 14px;
+
+  color: #6d28d9;
+
+  background: rgba(255, 255, 255, 0.65);
+
+  border: 1px solid rgba(124, 58, 237, 0.15);
+
+  border-radius: 50px;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  box-shadow:
+    0 8px 25px rgba(124, 58, 237, 0.08);
+
+  backdrop-filter: blur(12px);
+
+  animation: badgeFloat 3s ease-in-out infinite;
+}
+
+.section-heading h2 {
+  margin-bottom: 15px;
+
+  color: #111827;
+
+  font-size: clamp(32px, 4vw, 48px);
+
+  line-height: 1.15;
+
+  letter-spacing: -1.5px;
+}
+
+.section-heading h2 strong {
+  background:
+    linear-gradient(90deg,
+      #0891b2,
+      #6366f1,
+      #7c3aed);
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.section-heading p {
+  color: #111214;
+
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+
+/* ======================================== SEARCH BOX ======================================== */
+
+.parking-search-box {
+  max-width: 1100px;
+
+  margin: auto;
+  padding: 22px;
+
+  display: grid;
+
+  grid-template-columns:
+    1.3fr 1fr 1fr auto;
+
+  align-items: end;
+
+  gap: 16px;
+
+  background: rgba(255, 255, 255, 0.75);
+
+  border: 1px solid rgba(226, 232, 240, 0.9);
+
+  border-radius: 22px;
+
+  box-shadow:
+    0 20px 50px rgba(79, 70, 229, 0.1);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  transition: all 0.3s ease;
+}
+
+.parking-search-box:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 25px 60px rgba(79, 70, 229, 0.14);
+}
+
+
+/* Search Field */
+
+.search-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.search-field label {
+  color: #334155;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+
+/* Search Input */
+
+.search-input {
+  min-height: 48px;
+
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 0 13px;
+
+  background: #f8fafc;
+
+  border: 1px solid #e2e8f0;
+
+  border-radius: 11px;
+
+  transition: all 0.3s ease;
+}
+
+.search-input:focus-within {
+  background: #ffffff;
+
+  border-color: #8b5cf6;
+
+  box-shadow:
+    0 0 0 4px rgba(139, 92, 246, 0.08);
+}
+
+.search-input>span {
+  font-size: 17px;
+}
+
+.search-input input,
+.search-input select {
+  width: 100%;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: #334155;
+
+  font-size: 13px;
+}
+
+.search-input input::placeholder {
+  color: #94a3b8;
+}
+
+.search-input select {
+  cursor: pointer;
+}
+
+
+/* Search Button */
+
+.search-button {
+  min-height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 22px;
+
+  color: #ffffff;
+
+  background:
+    linear-gradient(135deg,
+      #0891b2,
+      #6366f1,
+      #7c3aed);
+
+  background-size: 200% 200%;
+
+  border-radius: 11px;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  box-shadow:
+    0 10px 22px rgba(99, 102, 241, 0.22);
+
+  transition: all 0.3s ease;
+}
+
+.search-button:hover {
+  transform: translateY(-3px);
+
+  background-position: 100% 50%;
+
+  box-shadow:
+    0 15px 28px rgba(124, 58, 237, 0.28);
+}
+
+.search-button:active {
+  transform: translateY(-1px);
+}
+
+
+/* ======================================== FEATURED PARKING ======================================== */
+
+.featured-parking-section {
+  position: relative;
+
+  padding: 90px 7%;
+
+  background:
+    radial-gradient(circle at 10% 30%,
+      rgba(34, 211, 238, 0.08),
+      transparent 30%),
+    radial-gradient(circle at 90% 70%,
+      rgba(124, 58, 237, 0.08),
+      transparent 30%),
+    #f8fafc;
+}
+
+
+/* Parking Cards */
+
+.parking-cards {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 360px));
+  justify-content: center;
+  gap: 24px;
+}
+
+.parking-card-item {
+  overflow: hidden;
+
+  background: rgba(255, 255, 255, 0.8);
+
+  border: 1px solid rgba(226, 232, 240, 0.8);
+
+  border-radius: 22px;
+
+  box-shadow:
+    0 15px 40px rgba(79, 70, 229, 0.08);
+
+  backdrop-filter: blur(15px);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.parking-card-item:hover {
+  transform: translateY(-8px);
+
+  border-color: rgba(124, 58, 237, 0.2);
+
+  box-shadow:
+    0 25px 55px rgba(79, 70, 229, 0.14);
+}
+
+
+/* Parking Image */
+
+.parking-image {
+  position: relative;
+
+  height: 190px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background:
+    linear-gradient(135deg,
+      #cffafe,
+      #ddd6fe,
+      #e9d5ff);
+
+  overflow: hidden;
+}
+
+.parking-image::before {
+  content: "";
+
+  position: absolute;
+
+  width: 180px;
+  height: 180px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.25);
+
+  filter: blur(10px);
+
+  animation: parkingGlow 5s ease-in-out infinite;
+}
+
+@keyframes parkingGlow {
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.15);
+  }
+}
+
+
+/* Parking Icon */
+
+.parking-icon {
+  position: relative;
+  z-index: 1;
+
+  width: 90px;
+  height: 90px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 45px;
+
+  background: rgba(255, 255, 255, 0.45);
+
+  border: 1px solid rgba(255, 255, 255, 0.7);
+
+  border-radius: 24px;
+
+  backdrop-filter: blur(12px);
+
+  box-shadow:
+    0 15px 30px rgba(79, 70, 229, 0.12);
+
+  animation: iconFloat 4s ease-in-out infinite;
+}
+
+@keyframes iconFloat {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+
+/* Parking Status */
+
+.parking-status {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 2;
+
+  padding: 6px 10px;
+
+  color: #047857;
+
+  background: rgba(255, 255, 255, 0.75);
+
+  border-radius: 50px;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  backdrop-filter: blur(8px);
+}
+
+
+/* ======================================== TABLET ======================================== */
+
+@media (max-width: 1000px) {
+  .hero-section {
+    grid-template-columns: 1fr;
+
+    padding: 75px 6%;
+
+    text-align: center;
+  }
+
+  .hero-content {
+    max-width: 750px;
+
+    margin: auto;
+  }
+
+  .hero-content p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons,
+  .hero-stats {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    min-height: 450px;
+  }
+}
+
+@media (max-width: 900px) {
+  .parking-search-box {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .search-button {
+    width: 100%;
+  }
+
+  .parking-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+
+/* ======================================== MOBILE ======================================== */
+
+@media (max-width: 600px) {
+  .hero-section {
+    min-height: auto;
+
+    padding: 60px 20px 70px;
+
+    gap: 35px;
+  }
+
+  .hero-content h1 {
+    font-size: 46px;
+
+    letter-spacing: -2px;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+
+    width: 100%;
+  }
+
+  .hero-primary-btn,
+  .hero-secondary-btn {
+    width: 100%;
+
+    text-align: center;
+  }
+
+  .hero-stats {
+    gap: 22px;
+  }
+
+  .hero-stat strong {
+    font-size: 20px;
+  }
+
+  .hero-stat span {
+    font-size: 10px;
+  }
+
+  .hero-visual {
+    min-height: 400px;
+  }
+
+  .parking-card {
+    width: 100%;
+
+    padding: 18px;
+
+    border-radius: 22px;
+  }
+
+  .parking-slot {
+    height: 65px;
+  }
+
+  .floating-card {
+    padding: 10px 12px;
+  }
+
+  .floating-card-one {
+    top: 20px;
+    right: -5px;
+  }
+
+  .floating-card-two {
+    bottom: 20px;
+    left: -5px;
+  }
+
+  .parking-search-section {
+    padding: 65px 20px;
+  }
+
+  .section-heading {
+    margin-bottom: 30px;
+  }
+
+  .section-heading h2 {
+    font-size: 34px;
+  }
+
+  .section-heading p {
+    font-size: 14px;
+  }
+
+  .parking-search-box {
+    grid-template-columns: 1fr;
+
+    padding: 18px;
+
+    border-radius: 18px;
+  }
+
+  .search-input,
+  .search-button {
+    min-height: 50px;
+  }
+
+  .featured-parking-section {
+    padding: 65px 20px;
+  }
+
+  .parking-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ======================================== SMALL MOBILE ======================================== */
+
+@media (max-width: 400px) {
+  .hero-content h1 {
+    font-size: 39px;
+  }
+
+  .hero-stats {
+    gap: 14px;
+  }
+
+  .parking-visual {
+    gap: 8px;
+  }
+
+  .parking-slot {
+    height: 55px;
+  }
+
+  .floating-card {
+    transform: scale(0.9);
+  }
+}
+
+/* ======================================== PARKING CARD ALIGNMENT ======================================== */
+
+.parking-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 360px));
+  justify-content: center;
+  gap: 28px;
+}
+
+/* ======================================== STATUS ======================================== */
+
+.parking-status {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 2;
+
+  padding: 6px 10px;
+
+  color: #047857;
+  background: rgba(236, 253, 245, 0.9);
+
+  border: 1px solid rgba(16, 185, 129, 0.15);
+  border-radius: 50px;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  backdrop-filter: blur(8px);
+}
+
+/* ======================================== PARKING INFO ======================================== */
+
+.parking-info {
+  padding: 22px;
+}
+
+/* ======================================== PARKING TITLE ======================================== */
+
+.parking-title {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  gap: 10px;
+}
+
+.parking-title h3 {
+  color: #1e293b;
+
+  font-size: 17px;
+  font-weight: 750;
+  line-height: 1.3;
+}
+
+.parking-title>span {
+  flex-shrink: 0;
+
+  color: #d97706;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* ======================================== LOCATION ======================================== */
+
+.parking-location {
+  margin-top: 9px;
+
+  color: #64748b;
+
+  font-size: 12px;
+}
+
+/* ======================================== PARKING DETAILS ======================================== */
+
+.parking-details {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-top: 17px;
+}
+
+.parking-details span {
+  padding: 7px 9px;
+
+  color: #64748b;
+  background: #f8fafc;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+
+  font-size: 10px;
+}
+
+/* ======================================== PARKING BOTTOM ======================================== */
+
+.parking-bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  margin-top: 22px;
+  padding-top: 18px;
+
+  border-top: 1px solid #eef2f7;
+}
+
+.parking-bottom div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.parking-bottom small {
+  color: #94a3b8;
+
+  font-size: 10px;
+}
+
+.parking-bottom strong {
+  color: #7c3aed;
+
+  font-size: 20px;
+}
+
+.parking-bottom strong span {
+  color: #94a3b8;
+
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* ======================================== VIEW PARKING BUTTON ======================================== */
+
+.view-parking-btn {
+  padding: 9px 13px;
+
+  color: #6366f1;
+  background: rgba(99, 102, 241, 0.08);
+
+  border: 1px solid rgba(99, 102, 241, 0.12);
+  border-radius: 9px;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  transition: all 0.3s ease;
+}
+
+.view-parking-btn:hover {
+  color: #ffffff;
+
+  background: linear-gradient(135deg,
+      #0891b2,
+      #7c3aed);
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 18px rgba(124, 58, 237, 0.2);
+}
+
+/* ======================================== VIEW ALL ======================================== */
+
+.featured-action {
+  margin-top: 35px;
+
+  text-align: center;
+}
+
+.view-all-parking {
+  display: inline-flex;
+  align-items: center;
+
+  color: #6366f1;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  transition: all 0.3s ease;
+}
+
+.view-all-parking:hover {
+  color: #0891b2;
+
+  transform: translateX(4px);
+}
+
+/* ======================================== TABLET ======================================== */
+
+@media (max-width: 950px) {
+  .parking-cards {
+    grid-template-columns: repeat(2, minmax(300px, 360px));
+  }
+}
+
+/* ======================================== MOBILE ======================================== */
+
+@media (max-width: 650px) {
+  .featured-parking-section {
+    padding: 65px 20px;
+  }
+
+  .parking-cards {
+    grid-template-columns: minmax(0, 360px);
+    gap: 20px;
+  }
+
+  .parking-image {
+    height: 180px;
+  }
+
+  .parking-info {
+    padding: 20px;
+  }
+}
+
+/* ======================================== HOW IT WORKS ======================================== */
+
+.how-it-works-section {
+  position: relative;
+
+  padding: 100px 7%;
+
+  background:
+    radial-gradient(circle at 15% 50%,
+      rgba(34, 211, 238, 0.09),
+      transparent 30%),
+    radial-gradient(circle at 85% 50%,
+      rgba(124, 58, 237, 0.09),
+      transparent 30%),
+    #ffffff;
+
+  overflow: hidden;
+}
+
+/* ======================================== STEPS CONTAINER ======================================== */
+
+.steps-container {
+  position: relative;
+
+  max-width: 1150px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 25px;
+}
+
+/* ======================================== CONNECTING LINE ======================================== */
+
+.steps-container::before {
+  content: "";
+
+  position: absolute;
+
+  top: 45px;
+  left: 12%;
+  right: 12%;
+
+  height: 2px;
+
+  background: linear-gradient(90deg,
+      #22d3ee,
+      #6366f1,
+      #a855f7,
+      #22d3ee);
+
+  background-size: 200% 100%;
+
+  opacity: 0.25;
+
+  animation: stepLine 5s linear infinite;
+}
+
+@keyframes stepLine {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+/* ======================================== STEP CARD ======================================== */
+
+.step-card {
+  position: relative;
+  z-index: 1;
+
+  padding: 32px 22px;
+
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.72);
+
+  border: 1px solid rgba(226, 232, 240, 0.8);
+
+  border-radius: 22px;
+
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  box-shadow:
+    0 15px 35px rgba(79, 70, 229, 0.07);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.step-card:hover {
+  transform: translateY(-9px);
+
+  border-color: rgba(124, 58, 237, 0.18);
+
+  box-shadow:
+    0 25px 50px rgba(79, 70, 229, 0.13);
+}
+
+/* ======================================== STEP NUMBER ======================================== */
+
+.step-number {
+  position: absolute;
+
+  top: 12px;
+  right: 15px;
+
+  color: #cbd5e1;
+
+  font-size: 11px;
+  font-weight: 800;
+}
+
+/* ======================================== STEP ICON ======================================== */
+
+.step-icon {
+  position: relative;
+  z-index: 2;
+
+  width: 70px;
+  height: 70px;
+
+  margin: 0 auto 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 29px;
+
+  background: linear-gradient(135deg,
+      rgba(34, 211, 238, 0.12),
+      rgba(139, 92, 246, 0.14));
+
+  border: 1px solid rgba(139, 92, 246, 0.12);
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 10px 25px rgba(79, 70, 229, 0.08);
+
+  transition: all 0.35s ease;
+}
+
+.step-card:hover .step-icon {
+  transform:
+    translateY(-4px) rotate(-5deg) scale(1.06);
+
+  box-shadow:
+    0 15px 30px rgba(124, 58, 237, 0.14);
+}
+
+/* ======================================== STEP TEXT ======================================== */
+
+.step-card h3 {
+  margin-bottom: 10px;
+
+  color: #1e293b;
+
+  font-size: 17px;
+  font-weight: 750;
+}
+
+.step-card p {
+  color: #64748b;
+
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* ======================================== TABLET ======================================== */
+
+@media (max-width: 950px) {
+  .steps-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .steps-container::before {
+    display: none;
+  }
+}
+
+/* ======================================== MOBILE ======================================== */
+
+@media (max-width: 600px) {
+  .how-it-works-section {
+    padding: 70px 20px;
+  }
+
+  .steps-container {
+    grid-template-columns: 1fr;
+
+    gap: 18px;
+  }
+
+  .step-card {
+    padding: 28px 22px;
+  }
+}
+
+/* ======================================== KEY FEATURES SECTION ======================================== */
+
+.features-section {
+  position: relative;
+
+  padding: 100px 7%;
+
+  background:
+    radial-gradient(circle at 10% 20%,
+      rgba(34, 211, 238, 0.08),
+      transparent 30%),
+    radial-gradient(circle at 90% 80%,
+      rgba(124, 58, 237, 0.09),
+      transparent 30%),
+    #f8fafc;
+
+  overflow: hidden;
+}
+
+/* ======================================== FEATURES GRID ======================================== */
+
+.features-grid {
+  max-width: 1150px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 22px;
+}
+
+/* ======================================== FEATURE CARD ======================================== */
+
+.feature-card {
+  position: relative;
+  overflow: hidden;
+
+  padding: 28px;
+
+  background: rgba(255, 255, 255, 0.72);
+
+  border: 1px solid rgba(226, 232, 240, 0.85);
+
+  border-radius: 22px;
+
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  box-shadow:
+    0 15px 35px rgba(79, 70, 229, 0.06);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+
+  border-color: rgba(124, 58, 237, 0.2);
+
+  box-shadow:
+    0 25px 55px rgba(79, 70, 229, 0.13);
+}
+
+/* ======================================== CARD GLOW ======================================== */
+
+.feature-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: -70px;
+  right: -70px;
+
+  width: 150px;
+  height: 150px;
+
+  background: rgba(34, 211, 238, 0.12);
+
+  border-radius: 50%;
+
+  filter: blur(35px);
+
+  transition: all 0.4s ease;
+}
+
+.feature-card:hover::before {
+  transform: scale(1.5);
+
+  background: rgba(124, 58, 237, 0.14);
+}
+
+/* ======================================== FEATURE ICON ======================================== */
+
+.feature-icon {
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 20px;
+
+  font-size: 25px;
+
+  background: linear-gradient(135deg,
+      rgba(34, 211, 238, 0.12),
+      rgba(139, 92, 246, 0.14));
+
+  border: 1px solid rgba(139, 92, 246, 0.12);
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 8px 20px rgba(79, 70, 229, 0.08);
+
+  transition: all 0.35s ease;
+}
+
+.feature-card:hover .feature-icon {
+  transform:
+    translateY(-4px) rotate(-5deg) scale(1.08);
+
+  box-shadow:
+    0 12px 25px rgba(124, 58, 237, 0.15);
+}
+
+/* ======================================== FEATURE TITLE ======================================== */
+
+.feature-card h3 {
+  margin-bottom: 10px;
+
+  color: #1e293b;
+
+  font-size: 17px;
+  font-weight: 750;
+}
+
+/* ======================================== FEATURE DESCRIPTION ======================================== */
+
+.feature-card p {
+  margin-bottom: 18px;
+
+  color: #64748b;
+
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ======================================== FEATURE LINK ======================================== */
+
+.feature-link {
+  display: inline-flex;
+  align-items: center;
+
+  color: #6366f1;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.feature-link:hover {
+  color: #0891b2;
+
+  transform: translateX(5px);
+}
+
+.feature-card:hover .feature-link {
+  letter-spacing: 0.2px;
+}
+
+/* ======================================== TABLET RESPONSIVE ======================================== */
+
+@media (max-width: 950px) {
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ======================================== MOBILE RESPONSIVE ======================================== */
+
+@media (max-width: 650px) {
+  .features-section {
+    padding: 70px 20px;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .feature-card {
+    padding: 24px;
+  }
+}
+
+/* ======================================== SMALL MOBILE ======================================== */
+
+@media (max-width: 400px) {
+  .features-section {
+    padding: 60px 16px;
+  }
+
+  .feature-card {
+    padding: 22px;
+  }
+
+  .feature-icon {
+    width: 54px;
+    height: 54px;
+  }
+}
+
+/* ======================================== STATISTICS SECTION ======================================== */
+
+.statistics-section {
+  position: relative;
+
+  padding: 100px 7%;
+
+  background:
+    radial-gradient(circle at 15% 50%,
+      rgba(34, 211, 238, 0.10),
+      transparent 30%),
+    radial-gradient(circle at 85% 50%,
+      rgba(124, 58, 237, 0.10),
+      transparent 30%),
+    #ffffff;
+
+  overflow: hidden;
+}
+
+/* ======================================== STATISTICS GRID ======================================== */
+
+.statistics-grid {
+  max-width: 1150px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
+}
+
+/* ======================================== STAT CARD ======================================== */
+
+.stat-card {
+  position: relative;
+  overflow: hidden;
+
+  padding: 28px 22px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+
+  background: rgba(255, 255, 255, 0.72);
+
+  border: 1px solid rgba(226, 232, 240, 0.85);
+
+  border-radius: 20px;
+
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  box-shadow:
+    0 15px 35px rgba(79, 70, 229, 0.07);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-7px);
+
+  border-color: rgba(124, 58, 237, 0.2);
+
+  box-shadow:
+    0 25px 50px rgba(79, 70, 229, 0.13);
+}
+
+/* ======================================== CARD GLOW ======================================== */
+
+.stat-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: -60px;
+  right: -60px;
+
+  width: 130px;
+  height: 130px;
+
+  background: rgba(34, 211, 238, 0.12);
+
+  border-radius: 50%;
+
+  filter: blur(30px);
+
+  transition: all 0.4s ease;
+}
+
+.stat-card:hover::before {
+  transform: scale(1.5);
+
+  background: rgba(124, 58, 237, 0.14);
+}
+
+/* ======================================== STAT ICON ======================================== */
+
+.stat-icon {
+  flex-shrink: 0;
+
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 25px;
+
+  background: linear-gradient(135deg,
+      rgba(34, 211, 238, 0.12),
+      rgba(139, 92, 246, 0.14));
+
+  border: 1px solid rgba(139, 92, 246, 0.12);
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 8px 20px rgba(79, 70, 229, 0.08);
+
+  transition: all 0.35s ease;
+}
+
+.stat-card:hover .stat-icon {
+  transform:
+    rotate(-6deg) scale(1.08);
+
+  box-shadow:
+    0 12px 25px rgba(124, 58, 237, 0.15);
+}
+
+/* ======================================== STAT CONTENT ======================================== */
+
+.stat-content {
+  display: flex;
+  flex-direction: column;
+
+  gap: 5px;
+}
+
+.stat-content strong {
+  color: #1e293b;
+
+  font-size: 24px;
+  font-weight: 800;
+
+  line-height: 1;
+}
+
+.stat-content span {
+  color: #64748b;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* ======================================== STAT NUMBER EFFECT ======================================== */
+
+.stat-content strong {
+  background: linear-gradient(90deg,
+      #0891b2,
+      #6366f1,
+      #7c3aed);
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  background-size: 200% auto;
+
+  transition: background-position 0.4s ease;
+}
+
+.stat-card:hover .stat-content strong {
+  background-position: 100% center;
+}
+
+/* ======================================== STAT CARD SHINE ======================================== */
+
+.stat-card::after {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: -120%;
+
+  width: 70%;
+  height: 100%;
+
+  background: linear-gradient(90deg,
+      transparent,
+      rgba(255, 255, 255, 0.35),
+      transparent);
+
+  transform: skewX(-20deg);
+
+  transition: left 0.7s ease;
+}
+
+.stat-card:hover::after {
+  left: 140%;
+}
+
+/* ======================================== TABLET RESPONSIVE ======================================== */
+
+@media (max-width: 950px) {
+  .statistics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ======================================== MOBILE RESPONSIVE ======================================== */
+
+@media (max-width: 650px) {
+  .statistics-section {
+    padding: 70px 20px;
+  }
+
+  .statistics-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .stat-card {
+    padding: 24px 20px;
+  }
+}
+
+/* ======================================== SMALL MOBILE ======================================== */
+
+@media (max-width: 400px) {
+  .statistics-section {
+    padding: 60px 16px;
+  }
+
+  .stat-icon {
+    width: 54px;
+    height: 54px;
+
+    font-size: 23px;
+  }
+
+  .stat-content strong {
+    font-size: 22px;
+  }
+}
+
+/* ======================================== WHY CHOOSE PARKEASE ======================================== */
+
+.why-parkease-section {
+  position: relative;
+
+  padding: 100px 7%;
+
+  background:
+    radial-gradient(circle at 5% 50%,
+      rgba(34, 211, 238, 0.10),
+      transparent 30%),
+    radial-gradient(circle at 95% 50%,
+      rgba(124, 58, 237, 0.10),
+      transparent 30%),
+    #f8fafc;
+
+  overflow: hidden;
+}
+
+/* ======================================== MAIN CONTENT ======================================== */
+
+.why-parkease-content {
+  max-width: 1150px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  align-items: center;
+
+  gap: 70px;
+}
+
+/* ======================================== PARKING VISUAL ======================================== */
+
+.why-parkease-visual {
+  min-height: 380px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+}
+
+/* ======================================== PARKING ORBIT ======================================== */
+
+.parking-orbit {
+  position: relative;
+
+  width: 280px;
+  height: 280px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ======================================== ORBIT CIRCLE ======================================== */
+
+.orbit-circle {
+  position: absolute;
+
+  width: 260px;
+  height: 260px;
+
+  border: 2px dashed rgba(99, 102, 241, 0.25);
+
+  border-radius: 50%;
+
+  animation: orbitRotate 12s linear infinite;
+}
+
+@keyframes orbitRotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ======================================== ORBIT GLOW ======================================== */
+
+.parking-orbit::before {
+  content: "";
+
+  position: absolute;
+
+  width: 190px;
+  height: 190px;
+
+  background: linear-gradient(135deg,
+      rgba(34, 211, 238, 0.15),
+      rgba(124, 58, 237, 0.15));
+
+  border-radius: 50%;
+
+  filter: blur(12px);
+
+  animation: orbitPulse 4s ease-in-out infinite;
+}
+
+@keyframes orbitPulse {
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.12);
+  }
+}
+
+/* ======================================== ORBIT CAR ======================================== */
+
+.orbit-car {
+  position: relative;
+  z-index: 2;
+
+  width: 115px;
+  height: 115px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 52px;
+
+  background: rgba(255, 255, 255, 0.75);
+
+  border: 1px solid rgba(255, 255, 255, 0.9);
+
+  border-radius: 30px;
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  box-shadow:
+    0 20px 45px rgba(79, 70, 229, 0.15);
+
+  animation: carFloat 4s ease-in-out infinite;
+}
+
+@keyframes carFloat {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* ======================================== WHY POINTS ======================================== */
+
+.why-parkease-points {
+  display: flex;
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+/* ======================================== WHY POINT ======================================== */
+
+.why-point {
+  display: flex;
+  align-items: flex-start;
+
+  gap: 15px;
+
+  padding: 18px;
+
+  background: rgba(255, 255, 255, 0.68);
+
+  border: 1px solid rgba(226, 232, 240, 0.8);
+
+  border-radius: 16px;
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.why-point:hover {
+  transform: translateX(6px);
+
+  border-color: rgba(124, 58, 237, 0.18);
+
+  box-shadow:
+    0 12px 30px rgba(79, 70, 229, 0.09);
+}
+
+/* ======================================== WHY POINT ICON ======================================== */
+
+.why-point-icon {
+  flex-shrink: 0;
+
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 21px;
+
+  background: linear-gradient(135deg,
+      rgba(34, 211, 238, 0.12),
+      rgba(139, 92, 246, 0.14));
+
+  border: 1px solid rgba(139, 92, 246, 0.12);
+
+  border-radius: 13px;
+
+  box-shadow:
+    0 8px 18px rgba(79, 70, 229, 0.07);
+
+  transition: all 0.3s ease;
+}
+
+.why-point:hover .why-point-icon {
+  transform:
+    rotate(-6deg) scale(1.08);
+
+  box-shadow:
+    0 10px 22px rgba(124, 58, 237, 0.13);
+}
+
+/* ======================================== WHY POINT TITLE ======================================== */
+
+.why-point h3 {
+  margin-bottom: 6px;
+
+  color: #1e293b;
+
+  font-size: 15px;
+  font-weight: 750;
+}
+
+/* ======================================== WHY POINT DESCRIPTION ======================================== */
+
+.why-point p {
+  color: #64748b;
+
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+/* ======================================== TABLET RESPONSIVE ======================================== */
+
+@media (max-width: 950px) {
+  .why-parkease-content {
+    grid-template-columns: 1fr;
+
+    gap: 50px;
+  }
+
+  .why-parkease-visual {
+    min-height: 320px;
+  }
+
+  .why-parkease-points {
+    max-width: 700px;
+    width: 100%;
+
+    margin: auto;
+  }
+}
+
+/* ======================================== MOBILE RESPONSIVE ======================================== */
+
+@media (max-width: 650px) {
+  .why-parkease-section {
+    padding: 70px 20px;
+  }
+
+  .why-parkease-content {
+    gap: 35px;
+  }
+
+  .why-parkease-visual {
+    min-height: 280px;
+  }
+
+  .parking-orbit {
+    width: 230px;
+    height: 230px;
+  }
+
+  .orbit-circle {
+    width: 215px;
+    height: 215px;
+  }
+
+  .orbit-car {
+    width: 95px;
+    height: 95px;
+
+    font-size: 43px;
+
+    border-radius: 25px;
+  }
+
+  .why-point {
+    padding: 16px;
+
+    gap: 12px;
+  }
+}
+
+/* ======================================== SMALL MOBILE ======================================== */
+
+@media (max-width: 400px) {
+  .why-parkease-section {
+    padding: 60px 16px;
+  }
+
+  .why-parkease-visual {
+    min-height: 250px;
+  }
+
+  .parking-orbit {
+    width: 200px;
+    height: 200px;
+  }
+
+  .orbit-circle {
+    width: 190px;
+    height: 190px;
+  }
+
+  .orbit-car {
+    width: 85px;
+    height: 85px;
+
+    font-size: 38px;
+  }
+
+  .why-point-icon {
+    width: 44px;
+    height: 44px;
+
+    font-size: 19px;
+  }
+
+  .why-point h3 {
+    font-size: 14px;
+  }
+
+  .why-point p {
+    font-size: 11px;
+  }
+}
+
+/* ======================================== CTA SECTION ======================================== */
+
+.cta-section {
+  position: relative;
+
+  padding: 110px 7%;
+
+  background:
+    radial-gradient(circle at 15% 50%,
+      rgba(34, 211, 238, 0.18),
+      transparent 32%),
+    radial-gradient(circle at 85% 50%,
+      rgba(124, 58, 237, 0.18),
+      transparent 32%),
+    linear-gradient(135deg,
+      #ecfeff,
+      #f5f3ff,
+      #faf5ff);
+
+  overflow: hidden;
+}
+
+/* ======================================== CTA CONTENT ======================================== */
+
+.cta-content {
+  position: relative;
+  z-index: 2;
+
+  max-width: 850px;
+  margin: auto;
+
+  padding: 65px 45px;
+
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.55);
+
+  border: 1px solid rgba(255, 255, 255, 0.75);
+
+  border-radius: 30px;
+
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  box-shadow:
+    0 25px 60px rgba(79, 70, 229, 0.12);
+}
+
+/* ======================================== CTA BADGE ======================================== */
+
+.cta-badge {
+  display: inline-flex;
+  align-items: center;
+
+  margin-bottom: 18px;
+  padding: 8px 14px;
+
+  color: #6366f1;
+
+  background: rgba(139, 92, 246, 0.08);
+
+  border: 1px solid rgba(139, 92, 246, 0.15);
+
+  border-radius: 50px;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  box-shadow:
+    0 6px 18px rgba(79, 70, 229, 0.07);
+}
+
+/* ======================================== CTA HEADING ======================================== */
+
+.cta-content h2 {
+  max-width: 700px;
+  margin: 0 auto 16px;
+
+  color: #1e293b;
+
+  font-size: 42px;
+  line-height: 1.15;
+  font-weight: 800;
+
+  letter-spacing: -1px;
+}
+
+/* ======================================== CTA HEADING HIGHLIGHT ======================================== */
+
+.cta-content h2 strong {
+  background: linear-gradient(90deg,
+      #0891b2,
+      #6366f1,
+      #7c3aed);
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  background-size: 200% auto;
+
+  animation: ctaGradient 5s ease infinite;
+}
+
+@keyframes ctaGradient {
+  0% {
+    background-position: 0% center;
+  }
+
+  50% {
+    background-position: 100% center;
+  }
+
+  100% {
+    background-position: 0% center;
+  }
+}
+
+/* ======================================== CTA DESCRIPTION ======================================== */
+
+.cta-content p {
+  max-width: 620px;
+  margin: 0 auto;
+
+  color: #64748b;
+
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ======================================== CTA ACTIONS ======================================== */
+
+.cta-actions {
+  margin-top: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 14px;
+}
+
+/* ======================================== CTA PRIMARY BUTTON ======================================== */
+
+.cta-primary-btn {
+  position: relative;
+  overflow: hidden;
+
+  padding: 13px 22px;
+
+  color: #ffffff;
+
+  background: linear-gradient(135deg,
+      #0891b2,
+      #6366f1,
+      #7c3aed);
+
+  border-radius: 12px;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  box-shadow:
+    0 10px 25px rgba(99, 102, 241, 0.25);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.cta-primary-btn:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 16px 32px rgba(99, 102, 241, 0.32);
+}
+
+/* ======================================== CTA PRIMARY SHINE ======================================== */
+
+.cta-primary-btn::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: -120%;
+
+  width: 80%;
+  height: 100%;
+
+  background: rgba(255, 255, 255, 0.18);
+
+  transform: skewX(-20deg);
+
+  transition: left 0.6s ease;
+}
+
+.cta-primary-btn:hover::before {
+  left: 140%;
+}
+
+/* ======================================== CTA SECONDARY BUTTON ======================================== */
+
+.cta-secondary-btn {
+  padding: 12px 21px;
+
+  color: #4f46e5;
+
+  background: rgba(255, 255, 255, 0.65);
+
+  border: 1px solid rgba(99, 102, 241, 0.2);
+
+  border-radius: 12px;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease,
+    background 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.cta-secondary-btn:hover {
+  transform: translateY(-4px);
+
+  color: #0891b2;
+
+  background: rgba(255, 255, 255, 0.9);
+
+  border-color: rgba(34, 211, 238, 0.35);
+
+  box-shadow:
+    0 12px 25px rgba(79, 70, 229, 0.10);
+}
+
+/* ======================================== CTA DECORATIVE GLOW ======================================== */
+
+.cta-section::before {
+  content: "";
+
+  position: absolute;
+
+  width: 220px;
+  height: 220px;
+
+  top: -80px;
+  left: -70px;
+
+  background: rgba(34, 211, 238, 0.16);
+
+  border-radius: 50%;
+
+  filter: blur(45px);
+
+  animation: ctaGlowMove 6s ease-in-out infinite;
+}
+
+.cta-section::after {
+  content: "";
+
+  position: absolute;
+
+  width: 240px;
+  height: 240px;
+
+  right: -80px;
+  bottom: -90px;
+
+  background: rgba(124, 58, 237, 0.16);
+
+  border-radius: 50%;
+
+  filter: blur(50px);
+
+  animation: ctaGlowMove 7s ease-in-out infinite reverse;
+}
+
+@keyframes ctaGlowMove {
+
+  0%,
+  100% {
+    transform:
+      translate(0, 0) scale(1);
+  }
+
+  50% {
+    transform:
+      translate(25px, 20px) scale(1.15);
+  }
+}
+
+/* ======================================== TABLET RESPONSIVE ======================================== */
+
+@media (max-width: 768px) {
+  .cta-section {
+    padding: 85px 5%;
+  }
+
+  .cta-content {
+    padding: 55px 30px;
+  }
+
+  .cta-content h2 {
+    font-size: 34px;
+  }
+}
+
+/* ======================================== MOBILE RESPONSIVE ======================================== */
+
+@media (max-width: 600px) {
+  .cta-section {
+    padding: 70px 20px;
+  }
+
+  .cta-content {
+    padding: 45px 22px;
+
+    border-radius: 24px;
+  }
+
+  .cta-content h2 {
+    font-size: 29px;
+    line-height: 1.2;
+  }
+
+  .cta-content p {
+    font-size: 13px;
+  }
+
+  .cta-actions {
+    flex-direction: column;
+
+    width: 100%;
+
+    gap: 12px;
+  }
+
+  .cta-primary-btn,
+  .cta-secondary-btn {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+/* ======================================== SMALL MOBILE ======================================== */
+
+@media (max-width: 400px) {
+  .cta-section {
+    padding: 60px 16px;
+  }
+
+  .cta-content {
+    padding: 38px 18px;
+  }
+
+  .cta-content h2 {
+    font-size: 26px;
+  }
+
+  .cta-badge {
+    font-size: 11px;
+  }
+}
